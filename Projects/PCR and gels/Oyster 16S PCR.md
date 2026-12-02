@@ -194,7 +194,7 @@ Notes:
 - made sure to use unused dNTP aliquot in my freezer box (made by brandon a few months ago)
 - vortexed and spun-down water aliquots, primers, reaction buffer, and DNA dilutions
 - finished polymerase tube
-
+![](../../Images/Screenshot%202026-11-16%20170528.png)
 ## **11/19/2026
 - ## Reminders
 	- vortex and spindown MasterMix components (except dNTPs, polymerase, and albumin)
