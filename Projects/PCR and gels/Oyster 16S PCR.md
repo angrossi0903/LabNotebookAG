@@ -338,3 +338,4 @@ Notes for updating CSV:
 Notes for PCR: 
 - did double UV on pcr tubes, pipettes, pipette tips, and water aliquots
 - might have double loaded DNA into tube 8
+- reagents defrosted for about 25 minutes
