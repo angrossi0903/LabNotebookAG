@@ -333,6 +333,7 @@ Notes for updating CSV:
 - only use integer for tray number
 - update and push the same they day *
 - make new branch for each individual pcr run
+**Reminder: throw out contaminated pcrs
 
 Notes for PCR: 
 - 
