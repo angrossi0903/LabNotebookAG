@@ -336,4 +336,5 @@ Notes for updating CSV:
 **Reminder: throw out contaminated pcrs
 
 Notes for PCR: 
-- 
+- did double UV on pcr tubes, pipettes, pipette tips, and water aliquots
+- might have double loaded DNA into tube 8
