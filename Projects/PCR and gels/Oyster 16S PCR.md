@@ -346,6 +346,7 @@ Notes for PCR:
 	- vortex dilutions and then spin down briefly
 
 - re-doing PCR from last week with new aliquots of reagents (dNTPs; primers; Q5 reaction buffer)
+	- performing protocol with Jade watching
 - using diluted ladder (loading 2 microliters of DNA and 2 microliters of dye) 
 	- 50:500 dilution
 - Using samples August 2025, NSW1, 6, Gill through August 2025, NSW1, 10, Gill and primers ==0N 515F and 0N 806R==
