@@ -342,9 +342,8 @@ Notes for PCR:
 
 ## **12/9/2026
 - ## Reminders
-	- vortex and spindown MasterMix components (except dNTPs, polymerase, and albumin)
+	- vortex and spindown MasterMix components (except polymerase, and albumin)
 	- vortex dilutions and then spin down briefly
-
 - re-doing PCR from last week with new aliquots of reagents (dNTPs; primers; Q5 reaction buffer)
 	- performing protocol with Jade watching
 - using diluted ladder (loading 2 microliters of DNA and 2 microliters of dye) 

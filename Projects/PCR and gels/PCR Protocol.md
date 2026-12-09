@@ -42,7 +42,6 @@ copy & paste table off of mm_calculations, note which primer you are using each 
 	2. ==copy mastermix component concentration table from google sheets everytime you use it==
 	3. ==mix reagents with pipette tip before removing==
 		- ==make sure especially to mix the polymerase== 
-	4) ==vortex mastermix before pipetting into pcr tubes==
 	
 2. Pipette 24uL of master mix into each replicate tube (3 replicates per sample)
 3. Pipette 1uL of DNA into each replicate tube
