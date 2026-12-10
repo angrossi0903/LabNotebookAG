@@ -406,8 +406,8 @@ Notes for updating CSV:
 **Reminder: throw out contaminated pcrs
 
 Notes for PCR: 
-
-
+- forgot to spin down DNA dilutions before adding to pcr tubes
+![](../../Images/Screenshot%202026-12-09%20151828.png)
 ## **12/10/2026
 - ## Reminders
 	- vortex and spindown MasterMix components (except polymerase, and albumin)
