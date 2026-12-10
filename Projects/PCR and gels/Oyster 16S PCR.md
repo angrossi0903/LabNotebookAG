@@ -477,3 +477,4 @@ Notes for updating CSV:
 **Reminder: throw out contaminated pcrs
 
 Notes for PCR: 
+- samples 11 and 12 dilution tubes got flipped so tubes 1-3 are sample 12 and 4-6 are sample 11
