@@ -478,3 +478,5 @@ Notes for updating CSV:
 
 Notes for PCR: 
 - samples 11 and 12 dilution tubes got flipped so tubes 1-3 are sample 12 and 4-6 are sample 11
+
+![](../../Images/Screenshot%202026-12-10%20143238.png)
