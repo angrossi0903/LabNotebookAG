@@ -549,3 +549,4 @@ Notes for updating CSV:
 - make new branch for each individual pcr run
 
 Notes for PCR: 
+- had an issue with github for about 15 minutes so reagents for mastermix sat out to defrost for a little bit longer than usual
