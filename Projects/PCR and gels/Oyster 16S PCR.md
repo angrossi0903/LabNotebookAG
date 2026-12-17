@@ -489,10 +489,10 @@ Notes for PCR:
 	- mix mastermix 5 times after adding water, do not vortex
 
 
-- doing PCR using same reagents from yesterday (dNTPs; primers; Q5 reaction buffer)
+- doing PCR using same reagents from last PCR except primers (dNTPs; Q5 reaction buffer)
 - using diluted ladder (loading 2 microliters of DNA and 2 microliters of dye) 
 	- 50:500 dilution
-- Using samples August 2025, NSW1, 16, Gill through August 2025, NSW1, 20, Gill and primers ==0N 515F and 0N 806R==
+- Using samples August 2025, NSW1, 16, Gill through August 2025, NSW1, 20, Gill and primers ==1N 515F and 1N 806R==
 	- Triplicate for each sample
 - Have a working PCR box in small freezer next to the Narwhal freezer
 - Taq and albumin in the same freezer
